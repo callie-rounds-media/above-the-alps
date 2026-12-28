@@ -10,7 +10,7 @@
 <meta property="og:title" content="Above the Alps · Callie Rounds + Kyle Zellner × Vavada">
 <meta property="og:description" content="A winter helicopter skydive over the snow-capped Swiss Alps.">
 <meta property="og:url" content="https://callierounds.com/above-the-alps/">
-<meta property="og:image" content="https://callierounds.com/above-the-alps/assets/og.jpg?v=6b1a8995">
+<meta property="og:image" content="https://callierounds.com/above-the-alps/assets/og.jpg?v=b2fab9ce">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -344,6 +344,22 @@
   }
 
   /* print + static PDF mode: nothing hidden, one slide per page */
+
+  /* her picks: words sit where the picture is empty */
+  @media (min-width:901px){
+    #hero .bg img{object-position:50% 50%;transform:scale(1);transform-origin:50% 45%}
+    #hero .inner{align-items:flex-start;justify-content:flex-start;padding:92px 32px 0;max-width:none;margin:0 0 0 16px}#hero h1{font-size:clamp(48px,5.7vw,100px)}#hero .duet{gap:10px}#hero .ring{width:38px;height:38px}#hero .nm b{font-size:13.5px}#hero .duet .vv{height:14px}#hero .duet .x{font-size:16px}
+    #hero .shade{background:radial-gradient(60% 70% at 4% 14%,rgba(7,10,24,.5) 0%,rgba(7,10,24,.25) 50%,rgba(7,10,24,0) 100%)}
+    #dunes .inner{position:absolute;left:32px;top:49%;width:270px;margin:0;max-width:none}#dunes h2{font-size:clamp(26px,2.6vw,42px);white-space:nowrap}#dunes h2 br,#cape h2 br{display:inline}#dunes .line{font-size:15px;margin-top:10px}#dunes .bg img{object-position:50% 50%}
+    #dunes .shade{background:radial-gradient(40% 50% at 4% 66%,rgba(7,10,14,.8) 0%,rgba(7,10,14,.45) 50%,rgba(7,10,14,0) 100%)}
+    #cape{padding-top:0;padding-bottom:64px}#cape h2{font-size:clamp(34px,4.3vw,70px)}#cape .line{max-width:330px}#cape .shade{background:linear-gradient(48deg,rgba(7,10,14,.78) 0%,rgba(7,10,14,.35) 26%,rgba(7,10,14,0) 46%)}#cape .bg img{object-position:50% 40%}
+    #exit .line{max-width:280px}#exit .bg img{object-position:50% 0;transform-origin:50% 0}
+  }
+  @media (max-width:900px){
+    #hero .bg{background:var(--ink)}#hero .bg img{height:auto;max-height:60svh;object-fit:cover;object-position:50% 25%;transform:none;transform-origin:50% 40%;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+    #hero .shade{background:none}#hero .inner{justify-content:flex-end;padding-bottom:112px;padding-top:0;height:100%}
+  }
+  @media (max-width:640px){#hero .bg img{height:100%;max-height:none;object-position:50% 0;transform-origin:50% 20%;-webkit-mask-image:none;mask-image:none}#brand h2 .it{white-space:nowrap}}
   @media print{.r{opacity:1!important;transform:none!important;filter:none!important}}
   @page{size:1280px 720px;margin:0}
   html.pdf body:after,html.pdf #wind,html.pdf #fall,html.pdf .scrollcue,html.pdf .cover{display:none!important}
@@ -378,8 +394,8 @@
 <section class="slide photo c" id="hero">
   <div class="frame">
     <div class="bg"><picture>
-      <source media="(max-width:900px)" srcset="assets/hero-m.jpg?v=2f14a654">
-      <img src="assets/hero.jpg?v=8b6f5ac7" alt="Concept render: Callie and Kyle on the skid of a black Vavada helicopter above the Swiss Alps at sunrise" fetchpriority="high">
+      <source media="(max-width:640px)" srcset="assets/hero-m.jpg?v=a505014a">
+      <img src="assets/hero.jpg?v=3cba5fe2" alt="Concept render: Callie and Kyle falling from a black Vavada helicopter, seen from below" fetchpriority="high">
     </picture></div>
     <div class="shade"></div>
   </div>
@@ -401,15 +417,15 @@
 <!-- 03 photo -->
 <section class="slide photo tl" id="dunes">
   <div class="frame">
-  <div class="bg"><img src="assets/freefall.jpg?v=c54db56f" alt="Concept render: Callie and Kyle in freefall above snow-capped peaks" loading="lazy"></div>
+  <div class="bg"><img src="assets/freefall.jpg?v=3cc075f8" alt="Concept render: Callie sitting in the open door of a black Vavada helicopter above the Swiss Alps" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cover rise"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="fill" d="M0 0H100V80C90 72 80 96 64 86C50 77 42 99 26 90C15 84 7 93 0 88Z"/><path class="edge" d="M100 80C90 72 80 96 64 86C50 77 42 99 26 90C15 84 7 93 0 88"/></svg></div>
   <div class="cap">Concept render</div>
   </div>
   <div class="inner">
-    <div class="eyebrow r">01 · The glaciers</div>
-    <h2 class="r d1">Over the <br><span class="it">glaciers.</span></h2>
-    <p class="line r d2">Freefall above snow and ice that run as far as you can&nbsp;see.</p>
+    <div class="eyebrow r">The door</div>
+    <h2 class="r d1">Snow-capped <br><span class="it">summits.</span></h2>
+    <p class="line r d2">Sitting in the open door, with jagged white summits stretching all the way to the&nbsp;horizon.</p>
   </div>
 </section>
 
@@ -418,16 +434,15 @@
   <div class="inner split">
     <div>
       <div class="eyebrow r">The plan</div>
-      <h2 class="r d1">Four moments,<br><span class="it">one winter.</span></h2>
-      <p class="line r d2">First light on the peaks, freefall over the glaciers, a parachute flight down a snowy valley and one last jump at blue&nbsp;hour.</p>
+      <h2 class="r d1">Three moments,<br><span class="it">one winter.</span></h2>
+      <p class="line r d2">First light on the peaks, freefall over the glaciers and a parachute flight down a snowy&nbsp;valley.</p>
       <div class="stops r d3">
         <div data-s="0"><b>01</b>Sunrise exit<span>First light on the peaks</span></div>
         <div data-s="1"><b>02</b>Glacier freefall<span>Snow and ice below</span></div>
         <div data-s="2"><b>03</b>Snowy valley<span>Under the parachute</span></div>
-        <div data-s="3"><b>04</b>Blue hour<span>The final jump</span></div>
       </div>
     </div>
-    <svg id="map" viewBox="0 225 640 595" role="img" aria-label="Diagram of the four moments, descending from the peaks to the valley">
+    <svg id="map" viewBox="0 225 640 595" role="img" aria-label="Diagram of the three moments, descending from the peaks to the valley">
       <defs>
         <linearGradient id="landg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(234,242,250,.38)"/><stop offset="1" stop-color="rgba(234,242,250,.04)"/></linearGradient>
         <linearGradient id="rtg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf2fa"/><stop offset="1" stop-color="#9cc9e8"/></linearGradient>
@@ -435,12 +450,11 @@
       <path class="ridge" d="M0 520L60 470L96 492L150 400L190 436L240 360L280 404L330 330L372 384L420 310L462 372L510 336L560 410L600 388L640 430"/>
       <path class="ridge" style="opacity:.45" d="M0 600L70 560L130 590L200 540L260 580L330 530L400 575L470 540L540 585L600 560L640 575"/>
       <path class="valley" d="M0 800C160 780 300 800 420 790C520 782 590 796 640 790"/>
-      <path class="ghost" d="M120 250 L300 420 L430 600 L520 780"/>
-      <path id="rt" d="M120 250 L300 420 L430 600 L520 780"/>
+      <path class="ghost" d="M120 250 L310 500 L520 780"/>
+      <path id="rt" d="M120 250 L310 500 L520 780"/>
       <g class="stop" data-s="0"><circle cx="120" cy="250" r="6"/><text class="n" x="136" y="244">01</text><text x="136" y="263">Sunrise exit</text></g>
-      <g class="stop" data-s="1"><circle cx="300" cy="420" r="6"/><text class="n" x="316" y="414">02</text><text x="316" y="433">Glacier freefall</text></g>
-      <g class="stop" data-s="2"><circle cx="430" cy="600" r="6"/><text class="n" x="446" y="594">03</text><text x="446" y="613">Snowy valley</text></g>
-      <g class="stop" data-s="3"><circle cx="520" cy="780" r="6"/><text class="n" x="504" y="774" text-anchor="end">04</text><text x="504" y="793" text-anchor="end">Blue hour</text></g>
+      <g class="stop" data-s="1"><circle cx="310" cy="500" r="6"/><text class="n" x="326" y="494">02</text><text x="326" y="513">Glacier freefall</text></g>
+      <g class="stop" data-s="2"><circle cx="520" cy="780" r="6"/><text class="n" x="504" y="774" text-anchor="end">03</text><text x="504" y="793" text-anchor="end">Snowy valley</text></g>
       <circle id="tip" r="4.5" cx="520" cy="780"/>
     </svg>
   </div>
@@ -449,15 +463,15 @@
 <!-- 05 photo -->
 <section class="slide photo bl" id="coast">
   <div class="frame">
-  <div class="bg"><img src="assets/skid.jpg?v=b0eef70b" alt="Concept render: Callie and Kyle hanging from a Vavada helicopter skid above the summits" loading="lazy"></div>
+  <div class="bg"><img src="assets/skid.jpg?v=4bb06fb0" alt="Concept render: Kyle hanging by one hand from the skid of the Vavada helicopter" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cover wash"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="fill" d="M100 0V100H16C25 90 8 78 17 64C26 50 7 38 16 24C22 14 11 7 17 0Z"/><path class="edge" d="M16 100C25 90 8 78 17 64C26 50 7 38 16 24C22 14 11 7 17 0"/></svg></div>
   <div class="cap">Concept render</div>
   </div>
   <div class="inner">
-    <div class="eyebrow r">02 · The skids</div>
+    <div class="eyebrow r">The skids</div>
     <h2 class="r d1">Hanging from <br><span class="it">the skids.</span></h2>
-    <p class="line r d2">The two of us side by side under the helicopter, right before we let&nbsp;go.</p>
+    <p class="line r d2">Kyle hanging from the helicopter by one hand, right before the&nbsp;jump.</p>
   </div>
 </section>
 
@@ -501,14 +515,14 @@
 <!-- exit photo -->
 <section class="slide photo tl" id="exit">
   <div class="frame">
-  <div class="bg"><img src="assets/exit.jpg?v=67c675a4" alt="Concept render: Callie and Kyle jumping off the Vavada helicopter skid together" loading="lazy"></div>
+  <div class="bg"><img src="assets/exit.jpg?v=5bf3bcad" alt="Concept render: Kyle on the helicopter skid holding Callie by the hand above a glacier" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cap">Concept render</div>
   </div>
   <div class="inner">
     <div class="eyebrow r">The exit</div>
     <h2 class="r d1">Letting go <br><span class="it">together.</span></h2>
-    <p class="line r d2">Kyle and I leave the helicopter at the same&nbsp;second.</p>
+    <p class="line r d2">Kyle holds my hand from the skid, then we both let&nbsp;go.</p>
   </div>
 </section>
 
@@ -518,9 +532,9 @@
     <div class="eyebrow r">The branding</div>
     <h2 class="r d1">Where Vavada <span class="it">can go.</span></h2>
     <div class="spots r d2">
-      <figure><img src="assets/b-heli.jpg?v=3cba5fe2" alt="Concept render: the Vavada logo along a black helicopter" loading="lazy"><figcaption><b>The helicopter</b><span>Your logo on the side and across the belly.</span></figcaption></figure>
+      <figure><img src="assets/b-heli.jpg?v=f3137316" alt="Concept render: Kyle holding Callie by the hand under the Vavada logo on the helicopter" loading="lazy"><figcaption><b>The helicopter</b><span>Your logo on the side and across the belly.</span></figcaption></figure>
       <figure><img src="assets/b-skid.jpg?v=cf4884f7" alt="Concept render: the Vavada logo on the helicopter skid" loading="lazy"><figcaption><b>The skids</b><span>Right where we hang before every jump.</span></figcaption></figure>
-      <figure><img src="assets/b-wear.jpg?v=0c51cb8a" alt="Concept render: Callie and Kyle wearing Vavada tops" loading="lazy"><figcaption><b>Our clothing</b><span>On both of us, from exit to landing.</span></figcaption></figure>
+      <figure><img src="assets/b-wear.jpg?v=9177e50b" alt="Concept render: Callie and Kyle wearing Vavada tops" loading="lazy"><figcaption><b>Our clothing</b><span>On both of us, from exit to landing.</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -528,15 +542,15 @@
 <!-- 07 photo -->
 <section class="slide photo bl" id="wine">
   <div class="frame">
-  <div class="bg"><img src="assets/canopy.jpg?v=053c415d" alt="Concept render: Callie and Kyle flying their parachutes down a snowy valley" loading="lazy"></div>
+  <div class="bg"><img src="assets/canopy.jpg?v=a05cb230" alt="Concept render: Kyle leaning out from the skid of the Vavada helicopter" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cover rows"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="cap">Concept render</div>
   </div>
   <div class="inner">
-    <div class="eyebrow r">03 · The valley</div>
-    <h2 class="r d1">Down the <br><span class="it">valley.</span></h2>
-    <p class="line r d2">Flying our parachutes down a snowy valley, with the peaks towering on both&nbsp;sides.</p>
+    <div class="eyebrow r">The valley</div>
+    <h2 class="r d1">High over <br><span class="it">the valley.</span></h2>
+    <p class="line r d2">Kyle out on the skid, with the snowy valley thousands of feet&nbsp;below.</p>
   </div>
 </section>
 
@@ -550,17 +564,17 @@
 </section>
 
 <!-- 09 photo -->
-<section class="slide photo tr" id="cape">
+<section class="slide photo bl" id="cape">
   <div class="frame">
-  <div class="bg"><img src="assets/bluehour.jpg?v=8714d046" alt="Concept render: Callie and Kyle falling away from the Vavada helicopter at blue hour" loading="lazy"></div>
+  <div class="bg"><img src="assets/bluehour.jpg?v=2b2fb18f" alt="Concept render: Callie leaning out from the skid of the Vavada helicopter above the glaciers" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cover door"><i></i><i></i></div>
   <div class="cap">Concept render</div>
   </div>
   <div class="inner">
-    <div class="eyebrow r">04 · Blue hour</div>
-    <h2 class="r d1">Ending at <br><span class="it">blue hour.</span></h2>
-    <p class="line r d2">The last jump is at dusk, with the snow glowing blue and the village lights coming on in the valley&nbsp;below.</p>
+    <div class="eyebrow r">The glaciers</div>
+    <h2 class="r d1">Over the <br><span class="it">glaciers.</span></h2>
+    <p class="line r d2">Leaning out above snow and ice that run as far as you can&nbsp;see.</p>
   </div>
 </section>
 
