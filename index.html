@@ -359,6 +359,17 @@
     #hero .bg{background:var(--ink)}#hero .bg img{height:auto;max-height:60svh;object-fit:cover;object-position:50% 25%;transform:none;transform-origin:50% 40%;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
     #hero .shade{background:none}#hero .inner{justify-content:flex-end;padding-bottom:112px;padding-top:0;height:100%}
   }
+  /* whole photo on every wide screen: nothing cropped, the spare room is a soft blur of the same picture */
+  @media (min-width:901px){
+    .photo .bg{overflow:hidden;background:#0a0f1a}
+    .photo .bg::before{content:"";position:absolute;inset:0;background:var(--l) 0 0/100% 100%}
+    #hero .scrollcue{left:48px;right:auto;transform:none}
+    .photo#hero .bg img,.photo#dunes .bg img,.photo#coast .bg img,.photo#exit .bg img,.photo#wine .bg img,.photo#cape .bg img{position:absolute;right:0;top:0;height:100%;width:auto;aspect-ratio:3/2;max-width:none;object-fit:cover;object-position:50% 50%;transform-origin:100% 50%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%);mask-image:linear-gradient(90deg,transparent 0,#000 16%)}
+  }
+  @media (min-width:901px) and (max-aspect-ratio:3/2){
+    .photo .bg::before{background-image:var(--b)}
+    .photo#hero .bg img,.photo#dunes .bg img,.photo#coast .bg img,.photo#exit .bg img,.photo#wine .bg img,.photo#cape .bg img{width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
+  }
   @media (max-width:640px){#hero .bg img{height:100%;max-height:none;object-position:50% 0;transform-origin:50% 20%;-webkit-mask-image:none;mask-image:none}#brand h2 .it{white-space:nowrap}}
   @media print{.r{opacity:1!important;transform:none!important;filter:none!important}}
   @page{size:1280px 720px;margin:0}
@@ -393,7 +404,7 @@
 <!-- 01 photo -->
 <section class="slide photo c" id="hero">
   <div class="frame">
-    <div class="bg"><picture>
+    <div class="bg" style="--l:url(assets/hero-l.jpg?v=6e792013);--b:url(assets/hero-b.jpg?v=d91ec513)"><picture>
       <source media="(max-width:640px)" srcset="assets/hero-m.jpg?v=a505014a">
       <img src="assets/hero.jpg?v=3cba5fe2" alt="Concept render: Callie and Kyle falling from a black Vavada helicopter, seen from below" fetchpriority="high">
     </picture></div>
@@ -417,7 +428,7 @@
 <!-- 03 photo -->
 <section class="slide photo tl" id="dunes">
   <div class="frame">
-  <div class="bg"><img src="assets/freefall.jpg?v=3cc075f8" alt="Concept render: Callie sitting in the open door of a black Vavada helicopter above the Swiss Alps" loading="lazy"></div>
+  <div class="bg" style="--l:url(assets/freefall-l.jpg?v=456b2504);--b:url(assets/freefall-b.jpg?v=15706f54)"><img src="assets/freefall.jpg?v=3cc075f8" alt="Concept render: Callie sitting in the open door of a black Vavada helicopter above the Swiss Alps" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cover rise"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="fill" d="M0 0H100V80C90 72 80 96 64 86C50 77 42 99 26 90C15 84 7 93 0 88Z"/><path class="edge" d="M100 80C90 72 80 96 64 86C50 77 42 99 26 90C15 84 7 93 0 88"/></svg></div>
   <div class="cap">Concept render</div>
@@ -435,11 +446,11 @@
     <div>
       <div class="eyebrow r">The plan</div>
       <h2 class="r d1">Jumping together<br><span class="it">this January.</span></h2>
-      <p class="line r d2">Kyle and I flying up over the Alps, jumping out of the helicopter and landing in the&nbsp;snow.</p>
+      <p class="line r d2">Kyle and I will be taking a private helicopter up over the Alps, jumping out of it, and landing in the valley&nbsp;below.</p>
       <div class="stops r d3">
         <div data-s="0"><b>01</b>The flight up<span>Over the peaks</span></div>
         <div data-s="1"><b>02</b>The jump<span>Out of the helicopter</span></div>
-        <div data-s="2"><b>03</b>The landing<span>Down in the snow</span></div>
+        <div data-s="2"><b>03</b>The landing<span>In the valley below</span></div>
       </div>
     </div>
     <svg id="map" viewBox="0 225 640 595" role="img" aria-label="Diagram of the three moments, descending from the peaks to the valley">
@@ -463,7 +474,7 @@
 <!-- 05 photo -->
 <section class="slide photo bl" id="coast">
   <div class="frame">
-  <div class="bg"><img src="assets/skid.jpg?v=4bb06fb0" alt="Concept render: Kyle hanging by one hand from the skid of the Vavada helicopter" loading="lazy"></div>
+  <div class="bg" style="--l:url(assets/skid-l.jpg?v=d56f104a);--b:url(assets/skid-b.jpg?v=06cbdba1)"><img src="assets/skid.jpg?v=4bb06fb0" alt="Concept render: Kyle hanging by one hand from the skid of the Vavada helicopter" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cover wash"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="fill" d="M100 0V100H16C25 90 8 78 17 64C26 50 7 38 16 24C22 14 11 7 17 0Z"/><path class="edge" d="M16 100C25 90 8 78 17 64C26 50 7 38 16 24C22 14 11 7 17 0"/></svg></div>
   <div class="cap">Concept render</div>
@@ -515,7 +526,7 @@
 <!-- exit photo -->
 <section class="slide photo tl" id="exit">
   <div class="frame">
-  <div class="bg"><img src="assets/exit.jpg?v=5bf3bcad" alt="Concept render: Kyle on the helicopter skid holding Callie by the hand above a glacier" loading="lazy"></div>
+  <div class="bg" style="--l:url(assets/exit-l.jpg?v=de58d058);--b:url(assets/exit-b.jpg?v=c7b8f55a)"><img src="assets/exit.jpg?v=5bf3bcad" alt="Concept render: Kyle on the helicopter skid holding Callie by the hand above a glacier" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cap">Concept render</div>
   </div>
@@ -542,7 +553,7 @@
 <!-- 07 photo -->
 <section class="slide photo bl" id="wine">
   <div class="frame">
-  <div class="bg"><img src="assets/canopy.jpg?v=a05cb230" alt="Concept render: Kyle leaning out from the skid of the Vavada helicopter" loading="lazy"></div>
+  <div class="bg" style="--l:url(assets/canopy-l.jpg?v=48d20dcf);--b:url(assets/canopy-b.jpg?v=dd78a39a)"><img src="assets/canopy.jpg?v=a05cb230" alt="Concept render: Kyle leaning out from the skid of the Vavada helicopter" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cover rows"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="cap">Concept render</div>
@@ -566,7 +577,7 @@
 <!-- 09 photo -->
 <section class="slide photo bl" id="cape">
   <div class="frame">
-  <div class="bg"><img src="assets/bluehour.jpg?v=2b2fb18f" alt="Concept render: Callie leaning out from the skid of the Vavada helicopter above the glaciers" loading="lazy"></div>
+  <div class="bg" style="--l:url(assets/bluehour-l.jpg?v=b9fd74af);--b:url(assets/bluehour-b.jpg?v=97b55b0e)"><img src="assets/bluehour.jpg?v=2b2fb18f" alt="Concept render: Callie leaning out from the skid of the Vavada helicopter above the glaciers" loading="lazy"></div>
   <div class="shade"></div>
   <div class="cover door"><i></i><i></i></div>
   <div class="cap">Concept render</div>
@@ -726,7 +737,7 @@
     gsap.to('#wine .cover i',{scaleX:0,ease:'power1.inOut',stagger:.06,scrollTrigger:enter('#wine')});
     gsap.timeline({scrollTrigger:enter('#cape')}).to('#cape .cover i:first-child',{xPercent:-102,ease:'power1.inOut'},0).to('#cape .cover i:last-child',{xPercent:102,ease:'power1.inOut'},0);
     $$('.photo:not(#hero) .bg img').forEach(function(img){
-      gsap.fromTo(img,{scale:1.16,yPercent:-3},{scale:1.04,yPercent:3,ease:'none',scrollTrigger:{trigger:img.closest('.slide'),start:'top bottom',end:'bottom top',scrub:true}});
+      gsap.fromTo(img,{scale:1.12},{scale:1,ease:'none',scrollTrigger:{trigger:img.closest('.slide'),start:'top bottom',end:'top 8%',scrub:true}});
     });
 
     /* 04 the route draws itself across the map */
